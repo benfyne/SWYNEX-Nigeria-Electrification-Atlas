@@ -1,0 +1,5 @@
+FID,lga_name,community,lat,lon,power_system,power_kw,status,number_of_connections,fund_type,project,owner,condition,located,geom
+minigrids.60,Etche,Umuagwu,5.1723097,7.114312,Solar,7,Existing,,,IEEE USA;BoI;UNDP,GVE,Operational,Maybe,POINT (7.114311999999992 5.172309700000002)
+minigrids.62,Etche,Umuode,5.1117038,7.1010162,Solar,11,Existing,,,US Power Africa Inititive;GE Africa; IEEE;GVE,GVE,Operational,Maybe,POINT (7.101016200000009 5.111703799999999)
+minigrids.63,Etche,Umuokwu,5.1295675,7.1606433,Solar,11,Existing,,,US Power Africa Inititive; GE Africa;IEEE;GVE,GVE,Operational,Maybe,POINT (7.160643300000004 5.129567499999981)
+minigrids.16,Etche,Egbeke (Upgraded),5.19,7.216,Solar,52,Existing,486,,GVE;Grant from IEEE USA; BoI;UNDP,GVE,Operational,Yes,POINT (7.215999999999994 5.189999999999983)

@@ -1,0 +1,5 @@
+issue,affected_records,decision
+Missing connection counts,3,Flagged; original missing values retained.
+Missing funding type,4,Column retained; missing values not invented.
+Unconfirmed location,3,Flagged for verification; original values retained.
+Coordinate and geometry mismatch,0,Flagged for review; original coordinates retained.

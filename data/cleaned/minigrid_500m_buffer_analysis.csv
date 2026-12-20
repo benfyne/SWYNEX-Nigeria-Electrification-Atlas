@@ -1,0 +1,5 @@
+community,lga_name,power_kw,nearby_mv_line_records,mv_line_length_within_buffer_km,mv_line_within_500m
+Umuagwu,Etche,7,0,0.0,False
+Umuode,Etche,11,2,1.5057,True
+Umuokwu,Etche,11,2,1.892,True
+Egbeke (Upgraded),Etche,52,1,0.8026,True

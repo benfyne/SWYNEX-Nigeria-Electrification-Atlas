@@ -1,0 +1,5 @@
+dataset,raw_rows,cleaned_rows,raw_columns,cleaned_columns,row_count_match,original_columns_preserved,missing_values_preserved,validation
+MV distribution lines,2718,2718,11,16,True,True,True,PASS
+HV transmission lines,14,14,5,6,True,True,True,PASS
+Off-grid settlement survey,23,23,107,109,True,True,True,PASS
+Mini-grids,4,4,15,19,True,True,True,PASS

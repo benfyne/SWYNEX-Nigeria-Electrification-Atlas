@@ -1,0 +1,11 @@
+Issue,Records Affected,Investigation Finding,Decision,Status
+Missing line conditions,27,Some distribution lines have no recorded condition.,Retain missing values pending verification.,Reviewed
+Missing pole conditions,44,Some poles have no recorded condition.,Retain missing values pending verification.,Reviewed
+Missing classifications,11,Some records have incomplete line classifications.,Retain incomplete classifications pending verification.,Reviewed
+Repeated geometries,15,"Some geometries occur in multiple records, but the records are not exact duplicates.",Retain records; repeated geometry does not prove duplication.,Reviewed
+Classification review flags,23,Some line names and line types differ from a tentative expected mapping.,Flag for manual review; do not assume the mapping is authoritative.,Reviewed - pending verification
+Missing substation values,2591,Most records have no recorded substation name.,Retain missing values; do not invent substation names.,Reviewed
+Unusual substation description,1,One substation entry contains a transmission-line description instead of a clear substation name.,Flag for manual review; retain original text.,Reviewed - pending verification
+Missing operator values,2718,The operator column is completely empty.,Retain the column and document its missing values.,Reviewed
+Missing voltage values,2718,The voltage column is completely empty.,Retain the column and document its missing values.,Reviewed
+Missing voltage_kv values,2716,Only two records contain a voltage_kv value.,Retain available values and document missing values.,Reviewed

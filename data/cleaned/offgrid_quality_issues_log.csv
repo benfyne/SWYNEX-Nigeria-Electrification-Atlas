@@ -1,0 +1,5 @@
+issue,affected_records,details,decision
+Completely empty columns,7,"mini_grid_status, mini_grid_primary_generation_type, crop_cultivated_cashew, crop_cultivated_yam, crop_cultivated_cocoa, count_commercial_tea_shop, count_commercial_pos_shop",Retained columns; no values available.
+Suspicious grid construction year,1,Grid year outside the expected survey-era range.,Flagged for review; original values retained.
+Possible crop spelling variations,8,Examples include plaintain and palm karnel.,Flagged for review; original descriptions retained.
+Exact duplicate rows,0,Exact duplicate records in the original dataset.,No records removed.
